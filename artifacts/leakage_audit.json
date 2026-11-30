@@ -1,0 +1,50 @@
+{
+  "forbidden_overlap": [],
+  "top_single_feature_auc": [
+    [
+      "v14",
+      0.9564
+    ],
+    [
+      "v4",
+      0.9446
+    ],
+    [
+      "v12",
+      0.9439
+    ],
+    [
+      "v3",
+      0.9355
+    ],
+    [
+      "v10",
+      0.9261
+    ]
+  ],
+  "suspicious_columns_dropped": [],
+  "excluded": [
+    "transaction_id",
+    "time_seconds"
+  ],
+  "exact_duplicate_rows_in_raw": 1081,
+  "notes": [
+    "This public dataset ships no post-event columns (chargeback status etc.), so the audit's job is to prove nothing time- or label-derived is in the feature list and that partitions are disjoint in time and content.",
+    "time_seconds (an ever-growing counter) is excluded; only hour_of_day is used.",
+    "Scalers, imputers and winsorisation bounds are fitted on the train partition only.",
+    "Hyper-parameters and the decision threshold are tuned on validation; test is scored once."
+  ],
+  "duplicate_rows_across_partitions": {
+    "all_rows": {
+      "train_val": 70,
+      "train_test": 101,
+      "val_test": 1000
+    },
+    "fraud_rows": {
+      "train_val": 0,
+      "train_test": 0,
+      "val_test": 0
+    }
+  },
+  "data_fingerprint_sha256_16": "76274b691b16a6c4"
+}

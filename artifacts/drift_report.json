@@ -1,0 +1,1235 @@
+{
+  "windows": {
+    "validation (reference check)": {
+      "n": 62209,
+      "features": {
+        "amount": {
+          "psi": 0.0078,
+          "ks": 0.0411,
+          "status": "OK"
+        },
+        "v1": {
+          "psi": 1.5037,
+          "ks": 0.3943,
+          "status": "ALERT"
+        },
+        "v2": {
+          "psi": 0.0446,
+          "ks": 0.0908,
+          "status": "OK"
+        },
+        "v3": {
+          "psi": 1.2295,
+          "ks": 0.4864,
+          "status": "ALERT"
+        },
+        "v4": {
+          "psi": 0.17,
+          "ks": 0.1582,
+          "status": "ALERT"
+        },
+        "v5": {
+          "psi": 0.2628,
+          "ks": 0.2349,
+          "status": "ALERT"
+        },
+        "v6": {
+          "psi": 0.0676,
+          "ks": 0.0935,
+          "status": "OK"
+        },
+        "v7": {
+          "psi": 0.1253,
+          "ks": 0.1268,
+          "status": "ALERT"
+        },
+        "v8": {
+          "psi": 0.109,
+          "ks": 0.147,
+          "status": "ALERT"
+        },
+        "v9": {
+          "psi": 0.0701,
+          "ks": 0.0547,
+          "status": "OK"
+        },
+        "v10": {
+          "psi": 0.0784,
+          "ks": 0.095,
+          "status": "OK"
+        },
+        "v11": {
+          "psi": 0.4737,
+          "ks": 0.2056,
+          "status": "ALERT"
+        },
+        "v12": {
+          "psi": 0.3073,
+          "ks": 0.1047,
+          "status": "ALERT"
+        },
+        "v13": {
+          "psi": 0.0899,
+          "ks": 0.083,
+          "status": "OK"
+        },
+        "v14": {
+          "psi": 0.1307,
+          "ks": 0.1115,
+          "status": "ALERT"
+        },
+        "v15": {
+          "psi": 0.2763,
+          "ks": 0.2317,
+          "status": "ALERT"
+        },
+        "v16": {
+          "psi": 0.0119,
+          "ks": 0.029,
+          "status": "OK"
+        },
+        "v17": {
+          "psi": 0.0653,
+          "ks": 0.1106,
+          "status": "OK"
+        },
+        "v18": {
+          "psi": 0.0311,
+          "ks": 0.0656,
+          "status": "OK"
+        },
+        "v19": {
+          "psi": 0.0166,
+          "ks": 0.0447,
+          "status": "OK"
+        },
+        "v20": {
+          "psi": 0.0754,
+          "ks": 0.1328,
+          "status": "OK"
+        },
+        "v21": {
+          "psi": 0.2073,
+          "ks": 0.1886,
+          "status": "ALERT"
+        },
+        "v22": {
+          "psi": 0.329,
+          "ks": 0.2257,
+          "status": "ALERT"
+        },
+        "v23": {
+          "psi": 0.1628,
+          "ks": 0.16,
+          "status": "ALERT"
+        },
+        "v24": {
+          "psi": 0.1743,
+          "ks": 0.088,
+          "status": "WARN"
+        },
+        "v25": {
+          "psi": 0.3196,
+          "ks": 0.2452,
+          "status": "ALERT"
+        },
+        "v26": {
+          "psi": 0.1527,
+          "ks": 0.0616,
+          "status": "WARN"
+        },
+        "v27": {
+          "psi": 0.0587,
+          "ks": 0.08,
+          "status": "OK"
+        },
+        "v28": {
+          "psi": 0.8131,
+          "ks": 0.3325,
+          "status": "ALERT"
+        },
+        "log_amount": {
+          "psi": 0.0078,
+          "ks": 0.0411,
+          "status": "OK"
+        },
+        "hour_of_day": {
+          "psi": 3.9669,
+          "ks": 0.4341,
+          "status": "N/A"
+        }
+      },
+      "alerts": [
+        "feature drift: v1 PSI=1.5037",
+        "feature drift: v3 PSI=1.2295",
+        "feature drift: v4 PSI=0.17",
+        "feature drift: v5 PSI=0.2628",
+        "feature drift: v7 PSI=0.1253",
+        "feature drift: v8 PSI=0.109",
+        "feature drift: v11 PSI=0.4737",
+        "feature drift: v12 PSI=0.3073",
+        "feature drift: v14 PSI=0.1307",
+        "feature drift: v15 PSI=0.2763",
+        "feature drift: v21 PSI=0.2073",
+        "feature drift: v22 PSI=0.329",
+        "feature drift: v23 PSI=0.1628",
+        "feature drift: v25 PSI=0.3196",
+        "feature drift: v28 PSI=0.8131"
+      ],
+      "out_of_range_rate": 0.00641,
+      "score_psi": 0.0871,
+      "score_status": "OK"
+    },
+    "test window 1": {
+      "n": 23773,
+      "features": {
+        "amount": {
+          "psi": 0.0023,
+          "ks": 0.0183,
+          "status": "OK"
+        },
+        "v1": {
+          "psi": 1.4868,
+          "ks": 0.3895,
+          "status": "ALERT"
+        },
+        "v2": {
+          "psi": 0.0359,
+          "ks": 0.0698,
+          "status": "OK"
+        },
+        "v3": {
+          "psi": 1.2896,
+          "ks": 0.4968,
+          "status": "ALERT"
+        },
+        "v4": {
+          "psi": 0.1933,
+          "ks": 0.1675,
+          "status": "ALERT"
+        },
+        "v5": {
+          "psi": 0.223,
+          "ks": 0.2183,
+          "status": "ALERT"
+        },
+        "v6": {
+          "psi": 0.0835,
+          "ks": 0.1118,
+          "status": "OK"
+        },
+        "v7": {
+          "psi": 0.11,
+          "ks": 0.1159,
+          "status": "ALERT"
+        },
+        "v8": {
+          "psi": 0.0805,
+          "ks": 0.1247,
+          "status": "OK"
+        },
+        "v9": {
+          "psi": 0.0884,
+          "ks": 0.0693,
+          "status": "OK"
+        },
+        "v10": {
+          "psi": 0.0627,
+          "ks": 0.061,
+          "status": "OK"
+        },
+        "v11": {
+          "psi": 0.4963,
+          "ks": 0.2129,
+          "status": "ALERT"
+        },
+        "v12": {
+          "psi": 0.3084,
+          "ks": 0.1094,
+          "status": "ALERT"
+        },
+        "v13": {
+          "psi": 0.0729,
+          "ks": 0.0731,
+          "status": "OK"
+        },
+        "v14": {
+          "psi": 0.126,
+          "ks": 0.1162,
+          "status": "ALERT"
+        },
+        "v15": {
+          "psi": 0.3041,
+          "ks": 0.2394,
+          "status": "ALERT"
+        },
+        "v16": {
+          "psi": 0.0071,
+          "ks": 0.0174,
+          "status": "OK"
+        },
+        "v17": {
+          "psi": 0.0529,
+          "ks": 0.0943,
+          "status": "OK"
+        },
+        "v18": {
+          "psi": 0.0344,
+          "ks": 0.0707,
+          "status": "OK"
+        },
+        "v19": {
+          "psi": 0.0278,
+          "ks": 0.0546,
+          "status": "OK"
+        },
+        "v20": {
+          "psi": 0.0875,
+          "ks": 0.1438,
+          "status": "OK"
+        },
+        "v21": {
+          "psi": 0.1726,
+          "ks": 0.1653,
+          "status": "ALERT"
+        },
+        "v22": {
+          "psi": 0.272,
+          "ks": 0.1983,
+          "status": "ALERT"
+        },
+        "v23": {
+          "psi": 0.1951,
+          "ks": 0.1815,
+          "status": "ALERT"
+        },
+        "v24": {
+          "psi": 0.1803,
+          "ks": 0.0883,
+          "status": "WARN"
+        },
+        "v25": {
+          "psi": 0.3768,
+          "ks": 0.2691,
+          "status": "ALERT"
+        },
+        "v26": {
+          "psi": 0.1608,
+          "ks": 0.0595,
+          "status": "WARN"
+        },
+        "v27": {
+          "psi": 0.0633,
+          "ks": 0.0912,
+          "status": "OK"
+        },
+        "v28": {
+          "psi": 0.7794,
+          "ks": 0.3344,
+          "status": "ALERT"
+        },
+        "log_amount": {
+          "psi": 0.0023,
+          "ks": 0.0183,
+          "status": "OK"
+        },
+        "hour_of_day": {
+          "psi": 6.324,
+          "ks": 0.5659,
+          "status": "N/A"
+        }
+      },
+      "alerts": [
+        "feature drift: v1 PSI=1.4868",
+        "feature drift: v3 PSI=1.2896",
+        "feature drift: v4 PSI=0.1933",
+        "feature drift: v5 PSI=0.223",
+        "feature drift: v7 PSI=0.11",
+        "feature drift: v11 PSI=0.4963",
+        "feature drift: v12 PSI=0.3084",
+        "feature drift: v14 PSI=0.126",
+        "feature drift: v15 PSI=0.3041",
+        "feature drift: v21 PSI=0.1726",
+        "feature drift: v22 PSI=0.272",
+        "feature drift: v23 PSI=0.1951",
+        "feature drift: v25 PSI=0.3768",
+        "feature drift: v28 PSI=0.7794"
+      ],
+      "out_of_range_rate": 0.00681,
+      "score_psi": 0.1024,
+      "score_status": "WARN"
+    },
+    "test window 2": {
+      "n": 22131,
+      "features": {
+        "amount": {
+          "psi": 0.0119,
+          "ks": 0.054,
+          "status": "OK"
+        },
+        "v1": {
+          "psi": 1.5871,
+          "ks": 0.395,
+          "status": "ALERT"
+        },
+        "v2": {
+          "psi": 0.0283,
+          "ks": 0.0471,
+          "status": "OK"
+        },
+        "v3": {
+          "psi": 1.2372,
+          "ks": 0.4891,
+          "status": "ALERT"
+        },
+        "v4": {
+          "psi": 0.2309,
+          "ks": 0.1829,
+          "status": "ALERT"
+        },
+        "v5": {
+          "psi": 0.2281,
+          "ks": 0.2213,
+          "status": "ALERT"
+        },
+        "v6": {
+          "psi": 0.094,
+          "ks": 0.1279,
+          "status": "OK"
+        },
+        "v7": {
+          "psi": 0.1157,
+          "ks": 0.1173,
+          "status": "ALERT"
+        },
+        "v8": {
+          "psi": 0.0767,
+          "ks": 0.1208,
+          "status": "OK"
+        },
+        "v9": {
+          "psi": 0.1024,
+          "ks": 0.0798,
+          "status": "WARN"
+        },
+        "v10": {
+          "psi": 0.0649,
+          "ks": 0.0633,
+          "status": "OK"
+        },
+        "v11": {
+          "psi": 0.5055,
+          "ks": 0.2128,
+          "status": "ALERT"
+        },
+        "v12": {
+          "psi": 0.3243,
+          "ks": 0.1135,
+          "status": "ALERT"
+        },
+        "v13": {
+          "psi": 0.0686,
+          "ks": 0.0687,
+          "status": "OK"
+        },
+        "v14": {
+          "psi": 0.1482,
+          "ks": 0.1332,
+          "status": "ALERT"
+        },
+        "v15": {
+          "psi": 0.3373,
+          "ks": 0.2463,
+          "status": "ALERT"
+        },
+        "v16": {
+          "psi": 0.0103,
+          "ks": 0.0184,
+          "status": "OK"
+        },
+        "v17": {
+          "psi": 0.0566,
+          "ks": 0.1014,
+          "status": "OK"
+        },
+        "v18": {
+          "psi": 0.0273,
+          "ks": 0.0617,
+          "status": "OK"
+        },
+        "v19": {
+          "psi": 0.0377,
+          "ks": 0.0625,
+          "status": "OK"
+        },
+        "v20": {
+          "psi": 0.0877,
+          "ks": 0.1449,
+          "status": "OK"
+        },
+        "v21": {
+          "psi": 0.1543,
+          "ks": 0.143,
+          "status": "ALERT"
+        },
+        "v22": {
+          "psi": 0.2889,
+          "ks": 0.1939,
+          "status": "ALERT"
+        },
+        "v23": {
+          "psi": 0.2082,
+          "ks": 0.194,
+          "status": "ALERT"
+        },
+        "v24": {
+          "psi": 0.1915,
+          "ks": 0.0935,
+          "status": "WARN"
+        },
+        "v25": {
+          "psi": 0.4329,
+          "ks": 0.2937,
+          "status": "ALERT"
+        },
+        "v26": {
+          "psi": 0.197,
+          "ks": 0.0783,
+          "status": "WARN"
+        },
+        "v27": {
+          "psi": 0.0622,
+          "ks": 0.0731,
+          "status": "OK"
+        },
+        "v28": {
+          "psi": 0.8032,
+          "ks": 0.3254,
+          "status": "ALERT"
+        },
+        "log_amount": {
+          "psi": 0.0119,
+          "ks": 0.054,
+          "status": "OK"
+        },
+        "hour_of_day": {
+          "psi": 6.8692,
+          "ks": 0.7005,
+          "status": "N/A"
+        }
+      },
+      "alerts": [
+        "feature drift: v1 PSI=1.5871",
+        "feature drift: v3 PSI=1.2372",
+        "feature drift: v4 PSI=0.2309",
+        "feature drift: v5 PSI=0.2281",
+        "feature drift: v7 PSI=0.1157",
+        "feature drift: v11 PSI=0.5055",
+        "feature drift: v12 PSI=0.3243",
+        "feature drift: v14 PSI=0.1482",
+        "feature drift: v15 PSI=0.3373",
+        "feature drift: v21 PSI=0.1543",
+        "feature drift: v22 PSI=0.2889",
+        "feature drift: v23 PSI=0.2082",
+        "feature drift: v25 PSI=0.4329",
+        "feature drift: v28 PSI=0.8032"
+      ],
+      "out_of_range_rate": 0.00529,
+      "score_psi": 0.1231,
+      "score_status": "WARN"
+    },
+    "test window 3": {
+      "n": 17507,
+      "features": {
+        "amount": {
+          "psi": 0.0334,
+          "ks": 0.0938,
+          "status": "OK"
+        },
+        "v1": {
+          "psi": 1.5144,
+          "ks": 0.3613,
+          "status": "ALERT"
+        },
+        "v2": {
+          "psi": 0.0462,
+          "ks": 0.0708,
+          "status": "OK"
+        },
+        "v3": {
+          "psi": 1.2558,
+          "ks": 0.4913,
+          "status": "ALERT"
+        },
+        "v4": {
+          "psi": 0.2452,
+          "ks": 0.1872,
+          "status": "ALERT"
+        },
+        "v5": {
+          "psi": 0.301,
+          "ks": 0.2466,
+          "status": "ALERT"
+        },
+        "v6": {
+          "psi": 0.096,
+          "ks": 0.1339,
+          "status": "OK"
+        },
+        "v7": {
+          "psi": 0.1325,
+          "ks": 0.1423,
+          "status": "ALERT"
+        },
+        "v8": {
+          "psi": 0.0604,
+          "ks": 0.1035,
+          "status": "OK"
+        },
+        "v9": {
+          "psi": 0.0895,
+          "ks": 0.0851,
+          "status": "OK"
+        },
+        "v10": {
+          "psi": 0.0631,
+          "ks": 0.0586,
+          "status": "OK"
+        },
+        "v11": {
+          "psi": 0.488,
+          "ks": 0.2031,
+          "status": "ALERT"
+        },
+        "v12": {
+          "psi": 0.3865,
+          "ks": 0.1304,
+          "status": "ALERT"
+        },
+        "v13": {
+          "psi": 0.0798,
+          "ks": 0.0681,
+          "status": "OK"
+        },
+        "v14": {
+          "psi": 0.1236,
+          "ks": 0.118,
+          "status": "ALERT"
+        },
+        "v15": {
+          "psi": 0.3103,
+          "ks": 0.2362,
+          "status": "ALERT"
+        },
+        "v16": {
+          "psi": 0.0175,
+          "ks": 0.0359,
+          "status": "OK"
+        },
+        "v17": {
+          "psi": 0.0873,
+          "ks": 0.1251,
+          "status": "OK"
+        },
+        "v18": {
+          "psi": 0.0554,
+          "ks": 0.0904,
+          "status": "OK"
+        },
+        "v19": {
+          "psi": 0.0502,
+          "ks": 0.0742,
+          "status": "OK"
+        },
+        "v20": {
+          "psi": 0.0725,
+          "ks": 0.1304,
+          "status": "OK"
+        },
+        "v21": {
+          "psi": 0.1762,
+          "ks": 0.1361,
+          "status": "ALERT"
+        },
+        "v22": {
+          "psi": 0.2792,
+          "ks": 0.1765,
+          "status": "ALERT"
+        },
+        "v23": {
+          "psi": 0.2012,
+          "ks": 0.1832,
+          "status": "ALERT"
+        },
+        "v24": {
+          "psi": 0.1902,
+          "ks": 0.0789,
+          "status": "WARN"
+        },
+        "v25": {
+          "psi": 0.4377,
+          "ks": 0.2958,
+          "status": "ALERT"
+        },
+        "v26": {
+          "psi": 0.2257,
+          "ks": 0.0769,
+          "status": "WARN"
+        },
+        "v27": {
+          "psi": 0.0678,
+          "ks": 0.061,
+          "status": "OK"
+        },
+        "v28": {
+          "psi": 0.7615,
+          "ks": 0.3166,
+          "status": "ALERT"
+        },
+        "log_amount": {
+          "psi": 0.0334,
+          "ks": 0.0938,
+          "status": "OK"
+        },
+        "hour_of_day": {
+          "psi": 6.8924,
+          "ks": 0.8554,
+          "status": "N/A"
+        }
+      },
+      "alerts": [
+        "feature drift: v1 PSI=1.5144",
+        "feature drift: v3 PSI=1.2558",
+        "feature drift: v4 PSI=0.2452",
+        "feature drift: v5 PSI=0.301",
+        "feature drift: v7 PSI=0.1325",
+        "feature drift: v11 PSI=0.488",
+        "feature drift: v12 PSI=0.3865",
+        "feature drift: v14 PSI=0.1236",
+        "feature drift: v15 PSI=0.3103",
+        "feature drift: v21 PSI=0.1762",
+        "feature drift: v22 PSI=0.2792",
+        "feature drift: v23 PSI=0.2012",
+        "feature drift: v25 PSI=0.4377",
+        "feature drift: v28 PSI=0.7615"
+      ],
+      "out_of_range_rate": 0.00417,
+      "score_psi": 0.1138,
+      "score_status": "WARN"
+    }
+  },
+  "rolling_windows": {
+    "test window 1": {
+      "n": 23773,
+      "features": {
+        "amount": {
+          "psi": 0.0047,
+          "ks": 0.0361,
+          "status": "OK"
+        },
+        "v1": {
+          "psi": 0.0024,
+          "ks": 0.0176,
+          "status": "OK"
+        },
+        "v2": {
+          "psi": 0.0047,
+          "ks": 0.0229,
+          "status": "OK"
+        },
+        "v3": {
+          "psi": 0.0015,
+          "ks": 0.0142,
+          "status": "OK"
+        },
+        "v4": {
+          "psi": 0.0073,
+          "ks": 0.0208,
+          "status": "OK"
+        },
+        "v5": {
+          "psi": 0.0024,
+          "ks": 0.0261,
+          "status": "OK"
+        },
+        "v6": {
+          "psi": 0.0031,
+          "ks": 0.0262,
+          "status": "OK"
+        },
+        "v7": {
+          "psi": 0.0037,
+          "ks": 0.0216,
+          "status": "OK"
+        },
+        "v8": {
+          "psi": 0.0089,
+          "ks": 0.0335,
+          "status": "OK"
+        },
+        "v9": {
+          "psi": 0.0026,
+          "ks": 0.0198,
+          "status": "OK"
+        },
+        "v10": {
+          "psi": 0.0066,
+          "ks": 0.0384,
+          "status": "OK"
+        },
+        "v11": {
+          "psi": 0.0028,
+          "ks": 0.028,
+          "status": "OK"
+        },
+        "v12": {
+          "psi": 0.0041,
+          "ks": 0.0328,
+          "status": "OK"
+        },
+        "v13": {
+          "psi": 0.0037,
+          "ks": 0.0206,
+          "status": "OK"
+        },
+        "v14": {
+          "psi": 0.0013,
+          "ks": 0.0086,
+          "status": "OK"
+        },
+        "v15": {
+          "psi": 0.0025,
+          "ks": 0.0143,
+          "status": "OK"
+        },
+        "v16": {
+          "psi": 0.0078,
+          "ks": 0.0291,
+          "status": "OK"
+        },
+        "v17": {
+          "psi": 0.0024,
+          "ks": 0.0283,
+          "status": "OK"
+        },
+        "v18": {
+          "psi": 0.0016,
+          "ks": 0.0153,
+          "status": "OK"
+        },
+        "v19": {
+          "psi": 0.0036,
+          "ks": 0.0182,
+          "status": "OK"
+        },
+        "v20": {
+          "psi": 0.0053,
+          "ks": 0.0279,
+          "status": "OK"
+        },
+        "v21": {
+          "psi": 0.0054,
+          "ks": 0.0472,
+          "status": "OK"
+        },
+        "v22": {
+          "psi": 0.006,
+          "ks": 0.0463,
+          "status": "OK"
+        },
+        "v23": {
+          "psi": 0.0031,
+          "ks": 0.0319,
+          "status": "OK"
+        },
+        "v24": {
+          "psi": 0.0015,
+          "ks": 0.0149,
+          "status": "OK"
+        },
+        "v25": {
+          "psi": 0.004,
+          "ks": 0.0308,
+          "status": "OK"
+        },
+        "v26": {
+          "psi": 0.0034,
+          "ks": 0.0242,
+          "status": "OK"
+        },
+        "v27": {
+          "psi": 0.0025,
+          "ks": 0.0268,
+          "status": "OK"
+        },
+        "v28": {
+          "psi": 0.0028,
+          "ks": 0.0188,
+          "status": "OK"
+        },
+        "log_amount": {
+          "psi": 0.0047,
+          "ks": 0.0361,
+          "status": "OK"
+        },
+        "hour_of_day": {
+          "psi": 8.2799,
+          "ks": 1.0,
+          "status": "N/A"
+        }
+      },
+      "alerts": [],
+      "out_of_range_rate": 0.00681,
+      "score_psi": 0.0049,
+      "score_status": "OK"
+    },
+    "test window 2": {
+      "n": 22131,
+      "features": {
+        "amount": {
+          "psi": 0.0377,
+          "ks": 0.0926,
+          "status": "OK"
+        },
+        "v1": {
+          "psi": 0.0105,
+          "ks": 0.0231,
+          "status": "OK"
+        },
+        "v2": {
+          "psi": 0.0194,
+          "ks": 0.0466,
+          "status": "OK"
+        },
+        "v3": {
+          "psi": 0.0018,
+          "ks": 0.0152,
+          "status": "OK"
+        },
+        "v4": {
+          "psi": 0.0119,
+          "ks": 0.0307,
+          "status": "OK"
+        },
+        "v5": {
+          "psi": 0.0047,
+          "ks": 0.0288,
+          "status": "OK"
+        },
+        "v6": {
+          "psi": 0.0086,
+          "ks": 0.0423,
+          "status": "OK"
+        },
+        "v7": {
+          "psi": 0.0083,
+          "ks": 0.028,
+          "status": "OK"
+        },
+        "v8": {
+          "psi": 0.0083,
+          "ks": 0.0275,
+          "status": "OK"
+        },
+        "v9": {
+          "psi": 0.0061,
+          "ks": 0.0327,
+          "status": "OK"
+        },
+        "v10": {
+          "psi": 0.0063,
+          "ks": 0.0387,
+          "status": "OK"
+        },
+        "v11": {
+          "psi": 0.0054,
+          "ks": 0.0377,
+          "status": "OK"
+        },
+        "v12": {
+          "psi": 0.0077,
+          "ks": 0.0335,
+          "status": "OK"
+        },
+        "v13": {
+          "psi": 0.0056,
+          "ks": 0.0273,
+          "status": "OK"
+        },
+        "v14": {
+          "psi": 0.0059,
+          "ks": 0.0229,
+          "status": "OK"
+        },
+        "v15": {
+          "psi": 0.0049,
+          "ks": 0.0242,
+          "status": "OK"
+        },
+        "v16": {
+          "psi": 0.0097,
+          "ks": 0.0298,
+          "status": "OK"
+        },
+        "v17": {
+          "psi": 0.0031,
+          "ks": 0.0264,
+          "status": "OK"
+        },
+        "v18": {
+          "psi": 0.0067,
+          "ks": 0.0213,
+          "status": "OK"
+        },
+        "v19": {
+          "psi": 0.0097,
+          "ks": 0.0266,
+          "status": "OK"
+        },
+        "v20": {
+          "psi": 0.0092,
+          "ks": 0.0328,
+          "status": "OK"
+        },
+        "v21": {
+          "psi": 0.0217,
+          "ks": 0.0712,
+          "status": "OK"
+        },
+        "v22": {
+          "psi": 0.0171,
+          "ks": 0.0661,
+          "status": "OK"
+        },
+        "v23": {
+          "psi": 0.0108,
+          "ks": 0.0436,
+          "status": "OK"
+        },
+        "v24": {
+          "psi": 0.0068,
+          "ks": 0.0206,
+          "status": "OK"
+        },
+        "v25": {
+          "psi": 0.0201,
+          "ks": 0.0513,
+          "status": "OK"
+        },
+        "v26": {
+          "psi": 0.0158,
+          "ks": 0.0433,
+          "status": "OK"
+        },
+        "v27": {
+          "psi": 0.0059,
+          "ks": 0.0253,
+          "status": "OK"
+        },
+        "v28": {
+          "psi": 0.0049,
+          "ks": 0.016,
+          "status": "OK"
+        },
+        "log_amount": {
+          "psi": 0.0377,
+          "ks": 0.0926,
+          "status": "OK"
+        },
+        "hour_of_day": {
+          "psi": 8.2799,
+          "ks": 1.0,
+          "status": "N/A"
+        }
+      },
+      "alerts": [],
+      "out_of_range_rate": 0.00529,
+      "score_psi": 0.0089,
+      "score_status": "OK"
+    },
+    "test window 3": {
+      "n": 17507,
+      "features": {
+        "amount": {
+          "psi": 0.0703,
+          "ks": 0.128,
+          "status": "OK"
+        },
+        "v1": {
+          "psi": 0.0218,
+          "ks": 0.051,
+          "status": "OK"
+        },
+        "v2": {
+          "psi": 0.0729,
+          "ks": 0.1034,
+          "status": "OK"
+        },
+        "v3": {
+          "psi": 0.005,
+          "ks": 0.0217,
+          "status": "OK"
+        },
+        "v4": {
+          "psi": 0.0276,
+          "ks": 0.0382,
+          "status": "OK"
+        },
+        "v5": {
+          "psi": 0.0087,
+          "ks": 0.031,
+          "status": "OK"
+        },
+        "v6": {
+          "psi": 0.0167,
+          "ks": 0.055,
+          "status": "OK"
+        },
+        "v7": {
+          "psi": 0.0163,
+          "ks": 0.0335,
+          "status": "OK"
+        },
+        "v8": {
+          "psi": 0.0186,
+          "ks": 0.046,
+          "status": "OK"
+        },
+        "v9": {
+          "psi": 0.0111,
+          "ks": 0.0393,
+          "status": "OK"
+        },
+        "v10": {
+          "psi": 0.0285,
+          "ks": 0.0782,
+          "status": "OK"
+        },
+        "v11": {
+          "psi": 0.0029,
+          "ks": 0.0234,
+          "status": "OK"
+        },
+        "v12": {
+          "psi": 0.0402,
+          "ks": 0.0799,
+          "status": "OK"
+        },
+        "v13": {
+          "psi": 0.0151,
+          "ks": 0.0495,
+          "status": "OK"
+        },
+        "v14": {
+          "psi": 0.0037,
+          "ks": 0.013,
+          "status": "OK"
+        },
+        "v15": {
+          "psi": 0.0058,
+          "ks": 0.0266,
+          "status": "OK"
+        },
+        "v16": {
+          "psi": 0.0283,
+          "ks": 0.047,
+          "status": "OK"
+        },
+        "v17": {
+          "psi": 0.005,
+          "ks": 0.0187,
+          "status": "OK"
+        },
+        "v18": {
+          "psi": 0.021,
+          "ks": 0.0487,
+          "status": "OK"
+        },
+        "v19": {
+          "psi": 0.0144,
+          "ks": 0.0377,
+          "status": "OK"
+        },
+        "v20": {
+          "psi": 0.0116,
+          "ks": 0.0261,
+          "status": "OK"
+        },
+        "v21": {
+          "psi": 0.0422,
+          "ks": 0.1016,
+          "status": "OK"
+        },
+        "v22": {
+          "psi": 0.0308,
+          "ks": 0.093,
+          "status": "OK"
+        },
+        "v23": {
+          "psi": 0.0122,
+          "ks": 0.0341,
+          "status": "OK"
+        },
+        "v24": {
+          "psi": 0.0078,
+          "ks": 0.032,
+          "status": "OK"
+        },
+        "v25": {
+          "psi": 0.0208,
+          "ks": 0.0511,
+          "status": "OK"
+        },
+        "v26": {
+          "psi": 0.0354,
+          "ks": 0.0582,
+          "status": "OK"
+        },
+        "v27": {
+          "psi": 0.0144,
+          "ks": 0.0484,
+          "status": "OK"
+        },
+        "v28": {
+          "psi": 0.0072,
+          "ks": 0.0195,
+          "status": "OK"
+        },
+        "log_amount": {
+          "psi": 0.0703,
+          "ks": 0.128,
+          "status": "OK"
+        },
+        "hour_of_day": {
+          "psi": 8.2799,
+          "ks": 1.0,
+          "status": "N/A"
+        }
+      },
+      "alerts": [],
+      "out_of_range_rate": 0.00417,
+      "score_psi": 0.0052,
+      "score_status": "OK"
+    }
+  },
+  "top_features": [
+    "v14",
+    "v10",
+    "v4",
+    "v17",
+    "v12",
+    "v3",
+    "amount",
+    "v21"
+  ],
+  "retrain_decision": {
+    "retrain": false,
+    "reasons": []
+  },
+  "thresholds": {
+    "psi_warn": 0.1,
+    "psi_alert": 0.25,
+    "ks_alert": 0.1,
+    "out_of_range_alert": 0.02
+  }
+}

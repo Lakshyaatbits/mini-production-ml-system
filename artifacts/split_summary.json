@@ -1,0 +1,23 @@
+{
+  "train": {
+    "rows": 159187,
+    "frauds": 356,
+    "fraud_rate_pct": 0.224,
+    "start_h": 0.0,
+    "end_h": 31.2
+  },
+  "val": {
+    "rows": 62209,
+    "frauds": 53,
+    "fraud_rate_pct": 0.085,
+    "start_h": 31.2,
+    "end_h": 39.6
+  },
+  "test": {
+    "rows": 63411,
+    "frauds": 83,
+    "fraud_rate_pct": 0.131,
+    "start_h": 39.6,
+    "end_h": 48.0
+  }
+}

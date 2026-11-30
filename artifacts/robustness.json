@@ -1,0 +1,176 @@
+{
+  "input_cases": [
+    {
+      "case": "Baseline valid record",
+      "expected": "scored",
+      "observed": "scored",
+      "ok": true,
+      "detail": "score=0.0003, decision=approve"
+    },
+    {
+      "case": "Missing optional fields (only id, time, amount)",
+      "expected": "scored",
+      "observed": "scored",
+      "ok": true,
+      "detail": "score=0.0003, decision=approve"
+    },
+    {
+      "case": "Null / NaN values in v-features",
+      "expected": "scored",
+      "observed": "scored",
+      "ok": true,
+      "detail": "score=0.0004, decision=approve"
+    },
+    {
+      "case": "Numeric strings ('12.5') coerced",
+      "expected": "scored",
+      "observed": "scored",
+      "ok": true,
+      "detail": "score=0.0003, decision=approve"
+    },
+    {
+      "case": "Extreme but plausible amount (500,000)",
+      "expected": "scored",
+      "observed": "scored",
+      "ok": true,
+      "detail": "score=0.0006, decision=approve"
+    },
+    {
+      "case": "Extreme component values (|v| = 900)",
+      "expected": "scored",
+      "observed": "scored",
+      "ok": true,
+      "detail": "score=0.1372, decision=approve"
+    },
+    {
+      "case": "Zero amount",
+      "expected": "scored",
+      "observed": "scored",
+      "ok": true,
+      "detail": "score=0.0003, decision=approve"
+    },
+    {
+      "case": "Time beyond training horizon (10x)",
+      "expected": "scored",
+      "observed": "scored",
+      "ok": true,
+      "detail": "score=0.0003, decision=approve"
+    },
+    {
+      "case": "Impossible amount (negative)",
+      "expected": "rejected",
+      "observed": "rejected",
+      "ok": true,
+      "detail": "amount must be within [0, 1e+07]"
+    },
+    {
+      "case": "Impossible amount (> hard bound 1e7)",
+      "expected": "rejected",
+      "observed": "rejected",
+      "ok": true,
+      "detail": "amount must be within [0, 1e+07]"
+    },
+    {
+      "case": "Non-numeric amount ('abc')",
+      "expected": "rejected",
+      "observed": "rejected",
+      "ok": true,
+      "detail": "amount must be numeric"
+    },
+    {
+      "case": "Infinite amount",
+      "expected": "rejected",
+      "observed": "rejected",
+      "ok": true,
+      "detail": "amount must be finite"
+    },
+    {
+      "case": "Component beyond hard bound (1e6)",
+      "expected": "rejected",
+      "observed": "rejected",
+      "ok": true,
+      "detail": "v3 must be within [-10000, 10000]"
+    },
+    {
+      "case": "Non-numeric component ('n/a')",
+      "expected": "rejected",
+      "observed": "rejected",
+      "ok": true,
+      "detail": "v7 must be numeric"
+    },
+    {
+      "case": "Missing required field: amount",
+      "expected": "rejected",
+      "observed": "rejected",
+      "ok": true,
+      "detail": "missing required field 'amount'"
+    },
+    {
+      "case": "Missing required field: time_seconds",
+      "expected": "rejected",
+      "observed": "rejected",
+      "ok": true,
+      "detail": "missing required field 'time_seconds'"
+    },
+    {
+      "case": "Negative time_seconds",
+      "expected": "rejected",
+      "observed": "rejected",
+      "ok": true,
+      "detail": "time_seconds must be within [0, 1e+10]"
+    },
+    {
+      "case": "Empty transaction_id",
+      "expected": "rejected",
+      "observed": "rejected",
+      "ok": true,
+      "detail": "transaction_id must be a non-empty string (<=64 chars)"
+    },
+    {
+      "case": "Oversized transaction_id (10k chars)",
+      "expected": "rejected",
+      "observed": "rejected",
+      "ok": true,
+      "detail": "transaction_id must be a non-empty string (<=64 chars)"
+    },
+    {
+      "case": "Null amount",
+      "expected": "rejected",
+      "observed": "rejected",
+      "ok": true,
+      "detail": "amount is required"
+    }
+  ],
+  "failure_injection": [
+    {
+      "case": "Model raises at inference",
+      "expected": "fallback",
+      "observed": "fallback",
+      "ok": true,
+      "detail": "model_error:RuntimeError->rule_fallback; score=0.000"
+    },
+    {
+      "case": "Model returns NaN scores",
+      "expected": "fallback",
+      "observed": "fallback",
+      "ok": true,
+      "detail": "non_finite_score->rule_fallback; score=0.000"
+    },
+    {
+      "case": "Artifacts missing/corrupt at start-up",
+      "expected": "degraded + fallback",
+      "observed": "degraded + fallback",
+      "ok": true,
+      "detail": "/health -> degraded; model_unavailable->rule_fallback"
+    },
+    {
+      "case": "Model AND rule fallback both fail",
+      "expected": "default prior, approve",
+      "observed": "default_prior, approve",
+      "ok": true,
+      "detail": "score=0.0022 (training fraud rate)"
+    }
+  ],
+  "passed": 24,
+  "total": 24
+}

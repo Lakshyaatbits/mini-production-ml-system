@@ -1,0 +1,7 @@
+{
+  "A_temporal_split": 0.7398019981780909,
+  "B_random_split_mean": 0.8546829921855432,
+  "B_random_split_std": 0.02590382474274679,
+  "C_temporal_plus_time_counter": 0.7392646059612372,
+  "note": "Same hyper-parameters; A and C evaluated on the validation window, B on equally sized random hold-outs (5 seeds)."
+}
